@@ -1,0 +1,7 @@
+pandas
+numpy
+pyarrow
+contexttimer
+ray[default]
+apscheduler
+jupyter

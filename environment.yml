@@ -1,0 +1,14 @@
+name: sip-session1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pandas
+  - numpy
+  - pyarrow
+  - jupyter
+  - pip:
+      - contexttimer
+      - ray[default]
+      - apscheduler
